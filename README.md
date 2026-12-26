@@ -21,5 +21,4 @@ A Nako-styled floating Markdown scratchpad backed by local files.
 brew install quilldev/tap/nanotes
 ```
 
-The formula builds from source (Homebrew pulls in the Rust and Node build
-tools). See the [NaNotes repo](https://github.com/QuillDev/nanotes) for details.
+Installs the prebuilt macOS app (`Casks/nanotes.rb`). See the [NaNotes repo](https://github.com/QuillDev/nanotes) for details.
