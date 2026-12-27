@@ -1,14 +1,16 @@
 cask "nanotes" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.4.0"
-  sha256 arm:   "cae402c8239953e8143e5e1340236c7bdcc3cb830a2bf0f98486444b139db3e6",
-         intel: "405e702dadef5f281d46399cec0103b8cf948c53249711bdf4143452348b61b0"
+  version "0.5.0"
+  sha256 arm:   "8ea5cccae9e796ce072d416a3e7e162a7349de5adeefbe415284584b815d5721",
+         intel: "aa7f19b377b14ceb196cbd2b8806b506274b8ea128b7142b29bd81660c92accb"
 
   url "https://github.com/QuillDev/nanotes/releases/download/v#{version}/NaNotes_#{version}_#{arch}.app.tar.gz"
   name "NaNotes"
   desc "Floating Markdown scratchpad backed by local files"
   homepage "https://github.com/QuillDev/nanotes"
+
+  depends_on macos: ">= :sequoia"
 
   app "NaNotes.app"
 
