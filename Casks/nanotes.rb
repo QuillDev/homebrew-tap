@@ -1,9 +1,9 @@
 cask "nanotes" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.5.0"
-  sha256 arm:   "8ea5cccae9e796ce072d416a3e7e162a7349de5adeefbe415284584b815d5721",
-         intel: "aa7f19b377b14ceb196cbd2b8806b506274b8ea128b7142b29bd81660c92accb"
+  version "0.5.1"
+  sha256 arm:   "b57928db81b947acd71b111b431f27640ea1be8babed0db5b2ba7594a98abbb4",
+         intel: "46ecd58dda21256e9c90098d13386d52f5ad32535c1893b26b2ed749d483686d"
 
   url "https://github.com/QuillDev/nanotes/releases/download/v#{version}/NaNotes_#{version}_#{arch}.app.tar.gz"
   name "NaNotes"
